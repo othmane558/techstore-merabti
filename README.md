@@ -22,5 +22,5 @@ Arborescence minimale
 
 Conseils
 - Ouvrez `index.html` avec Live Server.
-
-Auteur: (à compléter par l’élève)
+W3C à venir
+Auteur: othmane merabti
