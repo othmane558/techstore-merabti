@@ -2,7 +2,7 @@
 Dépôt modèle pour le projet TechStore du parcours Web & IoT
 # TechStore – Template Parcours Web & IoT (S1–S2)
 
-Démarrer simplement avec une structure légère (mono‑page), compatible Live Server et prête pour évoluer en multi‑pages à partir de S3.
+Démarrer simplement avec une structure légère (mono‑page), compatible Live Server et prête pour évoluer en multi‑pages à partir de S3. sss
 
 Conventions
 - CSS: `assets/css/style.css`
